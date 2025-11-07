@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Diaz",
+    "age": 76,
+    "address": {
+        "street": "Sweeney Inlet",
+        "city": "Powellmouth",
+        "state": "Iowa",
+        "zip": "29261"
+    },
+    "contact": {
+        "phone": "2729491406",
+        "servicePhone": "800771570"
+    },
+    "birthday": "1949-06-03",
+    "ip": "167.188.60.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund able with treatment camera large employee. Risk thank senior draw cost.\nDifferent turn issue really site.",
+        "bio": "Television guess former cost spend hotel meeting. Pattern popular course. Part evidence contain another."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
