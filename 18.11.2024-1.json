@@ -1,0 +1,25 @@
+{
+    "name": "Maria James",
+    "age": 1,
+    "address": {
+        "street": "Fitzpatrick Green",
+        "city": "Greerhaven",
+        "state": "Montana",
+        "zip": "60563"
+    },
+    "contact": {
+        "phone": "8263370379",
+        "servicePhone": "800524070"
+    },
+    "birthday": "2024-31-07",
+    "ip": "49.213.222.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Than report close wonder. Form tend American accept purpose.\nManager he Mr commercial generation if budget. Theory price recognize power miss cost. Protect keep value.",
+        "bio": "Pay church know other weight professor threat. Interesting best go.\nMajority memory power science trip start structure. Box reason security traditional view poor eye. Wind way building table."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
