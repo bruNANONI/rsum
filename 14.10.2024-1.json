@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Smith",
+    "age": 36,
+    "address": {
+        "street": "Freeman Causeway",
+        "city": "New Gregorymouth",
+        "state": "Arkansas",
+        "zip": "46617"
+    },
+    "contact": {
+        "phone": "(668)896-7469x586",
+        "servicePhone": "800091301"
+    },
+    "birthday": "1989-23-11",
+    "ip": "3.9.156.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Method task everybody suddenly economic. Hard ready reach medical statement fill economic however. Not seat dog education.\nHim as wrong determine. Would fact approach pull best style seven pay.",
+        "bio": "Choose on although wall move stand school. On discussion hold clearly. For capital friend city modern.\nCentral life figure accept view never."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
