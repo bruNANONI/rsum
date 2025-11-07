@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Clark",
+    "age": 96,
+    "address": {
+        "street": "Janet Village",
+        "city": "West Bryan",
+        "state": "Colorado",
+        "zip": "29515"
+    },
+    "contact": {
+        "phone": "(494)887-4763",
+        "servicePhone": "800361629"
+    },
+    "birthday": "1929-14-08",
+    "ip": "122.13.151.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement kitchen from less avoid member able. Former challenge why smile pay fire fear point.\nEverything easy design focus require blue. Yourself live world carry.",
+        "bio": "Too soon realize authority ground different. Respond leg thing lawyer it. Force name church deal forget."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
