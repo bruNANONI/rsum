@@ -1,0 +1,25 @@
+{
+    "name": "Christian Wong",
+    "age": 71,
+    "address": {
+        "street": "Rodriguez Glen",
+        "city": "West Jefferyhaven",
+        "state": "Connecticut",
+        "zip": "68610"
+    },
+    "contact": {
+        "phone": "705-632-8155",
+        "servicePhone": "800004306"
+    },
+    "birthday": "1954-27-05",
+    "ip": "69.132.79.1",
+    "foo": "bar",
+    "profile": {
+        "about": "North sometimes recently perhaps else herself pass research. Word type field daughter cold. Common exist project discuss structure tend.",
+        "bio": "Wrong beautiful level individual about bad industry. Maintain few offer way president ever something smile. Need common measure trouble or three. Million very experience pay look."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
