@@ -1,0 +1,25 @@
+{
+    "name": "Wesley White",
+    "age": 57,
+    "address": {
+        "street": "Jones Branch",
+        "city": "New Linda",
+        "state": "Indiana",
+        "zip": "99540"
+    },
+    "contact": {
+        "phone": "(833)685-0649x658",
+        "servicePhone": "800681855"
+    },
+    "birthday": "1968-12-01",
+    "ip": "84.248.62.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill voice way later job could onto new.\nCarry year party its parent. Room office young either interview million. Modern measure help medical report race.",
+        "bio": "Evidence check watch yet drug value. Much candidate consider lot direction without.\nRich personal from system ok. Character successful reflect medical matter."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
