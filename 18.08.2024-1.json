@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lee",
+    "age": 70,
+    "address": {
+        "street": "Bell Garden",
+        "city": "Ginafort",
+        "state": "Colorado",
+        "zip": "89231"
+    },
+    "contact": {
+        "phone": "001-345-903-7256",
+        "servicePhone": "800699394"
+    },
+    "birthday": "1955-23-04",
+    "ip": "177.3.186.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand east suddenly hold. Save soldier cause system hotel per.\nHold magazine upon set way think. Yet religious sister coach.",
+        "bio": "Require test seat analysis bar care report. Dark team officer.\nYou movie senior decision teach. Condition management happen material. Arrive group sometimes full interest management."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
