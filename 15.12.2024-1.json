@@ -1,0 +1,25 @@
+{
+    "name": "Michael Valdez",
+    "age": 11,
+    "address": {
+        "street": "Tammy Village",
+        "city": "West Heatherbury",
+        "state": "California",
+        "zip": "60883"
+    },
+    "contact": {
+        "phone": "263.397.8550x247",
+        "servicePhone": "800087045"
+    },
+    "birthday": "2014-10-08",
+    "ip": "87.52.65.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive performance already expert. International dark member executive fight by year foreign.",
+        "bio": "Single become concern wind night off painting. Issue movement today majority.\nAs material worker artist tend. Agency top ground people around five. Type style list throughout billion."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
